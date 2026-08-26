@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECVC Gmail連携</title>
+<style>
+body{font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;max-width:720px;margin:0 auto;padding:2rem 1.2rem;color:#1a1a1a}
+h1{font-size:1.5rem;border-bottom:2px solid #eee;padding-bottom:.6rem}
+h2{font-size:1.1rem;margin-top:2rem}
+a{color:#0b5fff}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #eee;font-size:.9rem;color:#666}
+</style>
+</head>
+<body>
+<h1>ECVC Gmail連携</h1>
+
+<p>ECVC Gmail連携は、運営者が自分自身のGoogleアカウントのメールを、手元のパソコン上で動くAIアシスタント（Claude Code）から読み取るための、個人業務用ツールです。一般に配布・販売しているサービスではありません。</p>
+
+<h2>何をするツールか</h2>
+<p>運営者は物販事業の業務で、国際物流・通関・取引先とのやり取りをメールで行っています。関係するメールを手作業で探す時間を減らすため、自分が許可したGoogleアカウントに限って、メールの検索と本文の読み取りを行います。</p>
+
+<h2>使用するGoogleのデータ</h2>
+<ul>
+<li>Gmailのメッセージ本文、件名、差出人、日時、ラベル</li>
+<li>ログイン中のアカウントを識別するためのメールアドレスと基本プロフィール</li>
+</ul>
+<p>取得したデータは、運営者本人のパソコンの中だけで処理されます。外部のサーバーへ送信・保存することはなく、第三者へ提供・販売することもありません。</p>
+
+<h2>誰が使えるか</h2>
+<p>運営者本人および運営者が管理する業務用アカウントのみです。第三者の利用は想定していません。</p>
+
+<h2>技術的な構成</h2>
+<p>オープンソースのMCPサーバー <a href="https://github.com/taylorwilsdon/google_workspace_mcp">google_workspace_mcp</a> を、運営者のパソコン上でローカルに実行しています。認証はGoogleのOAuth 2.0を使用し、パスワードを保存することはありません。</p>
+
+<h2>プライバシーポリシー</h2>
+<p><a href="./privacy.html">プライバシーポリシーはこちら</a></p>
+
+<footer>
+運営者: トーマス合同会社<br>
+お問い合わせ: buppan231107@gmail.com
+</footer>
+</body>
+</html>
